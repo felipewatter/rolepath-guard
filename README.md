@@ -7,7 +7,7 @@
 [![CI](https://github.com/felipewatter/rolepath-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/felipewatter/rolepath-guard/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-[![Status](https://img.shields.io/badge/version-v1.0.0-informational)](CHANGELOG.md)
+[![Release](https://img.shields.io/github/v/release/felipewatter/rolepath-guard)](https://github.com/felipewatter/rolepath-guard/releases/latest)
 
 **[Documentation](docs/ARCHITECTURE.md) · [RBAC semantics](docs/SEMANTICS.md) · [Threat model](docs/THREAT_MODEL.md) · [Security policy](SECURITY.md) · [Examples](examples/)**
 
@@ -210,4 +210,4 @@ These links describe references and prior art, **not** certification, an endorse
 
 ---
 
-**Maintainer:** [felipewatter](https://github.com/felipewatter) · **Release:** v1.0.0
+**Maintainer:** [felipewatter](https://github.com/felipewatter) · **Release:** [latest release](https://github.com/felipewatter/rolepath-guard/releases/latest)
