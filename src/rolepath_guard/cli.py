@@ -34,7 +34,7 @@ def _save(text: str, path: str | None) -> None:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog='rolepath', description='Offline Kubernetes RBAC entitlement analysis')
-    parser.add_argument('--version', action='version', version='rolepath 1.0.0')
+    parser.add_argument('--version', action='version', version='rolepath 1.0.2')
     sub = parser.add_subparsers(dest='command', required=True)
     scan = sub.add_parser('scan', help='Analyze binding risks and output JSON/text/SARIF')
     scan.add_argument('--snapshot', required=True)

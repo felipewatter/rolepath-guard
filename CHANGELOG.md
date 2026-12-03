@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.0.2] - 2026-12-03
+
+- Align CLI version and documentation with the released RBAC analyzer.
+
 ## [1.0.0] - 2026-11-01
 
 ### Added
